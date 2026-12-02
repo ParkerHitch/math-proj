@@ -1,2 +1,4 @@
-Data gathered from:
+Game points data gathered from:
 https://www.basketball-reference.com/leagues/NBA_2026_totals.html
+Heights and weights gathered from:
+https://databallr.com/wingspan
